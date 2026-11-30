@@ -642,4 +642,10 @@
         "expirydate": "21-09-3027",
         "Allowoffline": false
     },
+    {
+        "device_id": "7be76c53d00a7056",
+        "key": "X108",
+        "expirydate": "30-09-3027",
+        "Allowoffline": false
+    },
 ]
