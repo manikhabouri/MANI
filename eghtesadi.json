@@ -773,4 +773,10 @@
         "expirydate": "02-05-2027",
         "Allowoffline": false
     },
+    {
+        "device_id": "abf429417a213e25",
+        "key": "E126",
+        "expirydate": "06-05-2027",
+        "Allowoffline": false
+    },
 ]
