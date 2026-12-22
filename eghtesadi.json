@@ -797,4 +797,10 @@
         "expirydate": "21-10-2027",
         "Allowoffline": false
     },
+    {
+        "device_id": "c05bb4b53cac9aa2",
+        "key": "E130",
+        "expirydate": "22-5-2027",
+        "Allowoffline": false
+    },
 ]
