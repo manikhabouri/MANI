@@ -684,4 +684,10 @@
         "expirydate": "29-5-2027",
         "Allowoffline": false
     },
+    {
+        "device_id": "89f07bf0aa0248cc",
+        "key": "X115",
+        "expirydate": "29-10-2027",
+        "Allowoffline": false
+    },
 ]
