@@ -803,4 +803,10 @@
         "expirydate": "22-5-2027",
         "Allowoffline": false
     },
+    {
+        "device_id": "66e1101c99413d1a",
+        "key": "E131",
+        "expirydate": "31-5-2027",
+        "Allowoffline": false
+    },
 ]
